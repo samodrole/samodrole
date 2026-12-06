@@ -12,7 +12,6 @@ Visit the live site at [samodrole.com](https://samodrole.com).
 |--------|------|
 | Pleno | [pleno.ca](https://pleno.ca/) |
 | Lost in the St. Lawrence | [samodrole.com](https://samodrole.com/projects/st-lawrence-river/) |
-| Bitcoin Died Again | [bitcoindiedagain.com](https://bitcoindiedagain.com/) |
 | Machines That Conquered | [samodrole.com](https://samodrole.com/projects/machines-that-conquered/) |
 | BC Hydro Rate Comparator | [samodrole.com](https://samodrole.com/projects/ratecomparator/) |
 | Canada Housing Starts by Province | [samodrole.com](https://samodrole.com/projects/canadahousing/) |
