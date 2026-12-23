@@ -6,6 +6,7 @@ Allow: /
 
 # Sitemap location (helps Google, Bing, and other crawlers discover all URLs)
 Sitemap: https://samodrole.com/sitemap.xml
+Sitemap: https://samodrole.com/projects/machines-that-conquered/sitemap.xml
 
 # Optional: disallow crawling of non-content paths if you add them later
 # Disallow: /api/
