@@ -11,6 +11,7 @@ Visit the live site at [samodrole.com](https://samodrole.com).
 | Project | Link |
 |--------|------|
 | Pleno | [pleno.ca](https://pleno.ca/) |
+| FramerTemplates | [framertemplates.com](https://www.framertemplates.com/) |
 | Lost in the St. Lawrence | [samodrole.com](https://samodrole.com/projects/st-lawrence-river/) |
 | Machines That Conquered | [samodrole.com](https://samodrole.com/projects/machines-that-conquered/) |
 | BC Hydro Rate Comparator | [samodrole.com](https://samodrole.com/projects/ratecomparator/) |
